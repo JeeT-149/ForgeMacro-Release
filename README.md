@@ -2,47 +2,29 @@
 
 A powerful game automation application designed for the Roblox game "Forge". This macro automates selling items, mining operations, and tracking your progress via Discord webhooks to make your grind completely hands-free.
 
+Works for World 1, World 2 & World 3
+
 Creator - JeeT-149
+
 Special Credits - AsphaltCake
 
 ## ✨ Features
 
-* 
-**Automated Selling System:** Uses OpenCV for template-based item recognition and automates the exact click sequence to sell your items.
-
-
-* 
-**Automated Mining:** Choose between "Only Mine" and "Mine+Kill" modes, featuring a continuous mining loop.
-
-
-* 
-**OCR Ore Detection & Anti-AFK:** Uses Tesseract OCR to detect ore notifications and automatically presses the 'W' key to prevent AFK kicks.
-
-
-* 
-**Discord Webhook Integration:** Tracks your session profit and ore counts, sending formatted embeds and screenshots directly to your Discord server.
-
-
-* 
-**UI Position Setup Wizard:** Features an easy 8-step guided setup to configure all your in-game clicking positions.
-
-
-* 
-**Smart Image Management:** Click and drag to capture custom item images, and set custom keep amounts for each item.
-
-
-* 
-**Global Hotkeys:** Start, stop, or manage the macro with customizable key bindings that work system-wide.
-
-
+* **Automated Selling System:** Uses OpenCV for template-based item recognition and automates the exact click sequence to sell your items.
+* **Automated Mining:** Choose between "Only Mine" and "Mine+Kill" modes, featuring a continuous mining loop.
+* **OCR Ore Detection & Anti-AFK:** Uses Tesseract OCR to detect ore notifications and automatically presses the 'W' key to prevent AFK kicks.
+* **Discord Webhook Integration:** Tracks your session profit and ore counts, sending formatted embeds and screenshots directly to your Discord server.
+* **UI Position Setup Wizard:** Features an easy 8-step guided setup to configure all your in-game clicking positions.
+* **Smart Image Management:** Click and drag to capture custom item images, and set custom keep amounts for each item.
+* **Global Hotkeys:** Start, stop, or manage the macro with customizable key bindings that work system-wide.
 
 ## 📋 Prerequisites
 
 Before getting started, ensure you have the following:
 
-* **Tesseract OCR:** Needs to be installed on your system. (https://github.com/tesseract-ocr/tesseract)
+* **Tesseract OCR:** Needs to be installed on your system. [Tesseract-OCR Download](https://github.com/tesseract-ocr/tesseract)
 * **Sell Anywhere Gamepass:** Required in-game for the macro to function properly.
-* **Support the Project:** Please star the repository on GitHub! (https://github.com/JeeT-149/ForgeMacro-Release)
+* **Support the Project:** Please star the repository on GitHub! [Github Repository Link](https://github.com/JeeT-149/ForgeMacro-Release)
 
 ## 🚀 Setup & Installation
 
@@ -52,19 +34,19 @@ Before getting started, ensure you have the following:
 4. **Add Ore Images:** Add images of the specific ores you want to sell.
 * *Important:* If you do not want to sell a specific ore, **do not** add its image!
 * *Keep Amounts:* You can choose to keep a specific amount of an ore by adding the number as a multiple of 5.
-
-
 5. **Set Mining Preferences:** Adjust your **Mining Wait** and **Mining Mode** according to your playstyle.
 
-## 🏃‍♂️ Auto-Movement Setup (World 2 Only)
+## 🏃‍♂️ Auto-Movement Setup (For World 2)
 
 If you are mining in World 2, follow these exact steps to prevent your character from being unable to mine rocks:
 
 1. **Link Tesseract:** Set the Tesseract path to where you installed it.
 *(Example: `C:\Program Files\Tesseract-OCR\tesseract.exe`)*
 2. **In-Game Settings:** Head over to your Forge settings and disable the **"Show item on notification"** option.
+<img width="410" height="311" alt="image" src="https://github.com/user-attachments/assets/e8e496be-eb09-4a72-ac2d-714fac51ef92" />
 
 3. **Set Detection Area:** Click the blue **Select Ore Detection Area** button and select the area on your screen as shown below.
+<img width="560" height="302" alt="image" src="https://github.com/user-attachments/assets/116966f7-b4e7-481c-8a88-76efbc3acdb6" />
 
 4. **Configure Movement:**
 * Enable the **Auto move forward** option.
